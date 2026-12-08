@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/voidmazejr/sordino-releases/releases/latest/download/Sordino.dmg"><img src="https://img.shields.io/badge/Download_for_macOS-1d1e21?style=for-the-badge&logo=apple&logoColor=f2f1ee" alt="Download Sordino for macOS" height="36"></a>
+  <a href="https://github.com/voidmazejr/sordino-releases/releases/latest/download/Sordino.dmg"><img src="assets/download.svg" width="232" height="48" alt="Download Sordino for Mac"></a>
 </p>
 
 <p align="center">
